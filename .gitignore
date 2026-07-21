@@ -1,0 +1,15 @@
+# Byte-compiled / class files
+*.class
+bin/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

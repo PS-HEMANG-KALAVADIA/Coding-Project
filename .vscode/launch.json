@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Coding Best Practices_bddb28f7"
+        },
+        {
+            "type": "java",
+            "name": "Employee Management System",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Coding Best Practices"
+        }
+    ]
+}
