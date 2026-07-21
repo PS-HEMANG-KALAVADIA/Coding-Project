@@ -90,9 +90,10 @@ Employee Management System/
 
 ---
 
-## Future Improvements
+## Screenshots
+<img width="535" height="709" alt="image" src="https://github.com/user-attachments/assets/11d042dc-03a5-4ce5-a632-0b47dddd1e60" />
+<img width="419" height="448" alt="image" src="https://github.com/user-attachments/assets/766a12f8-7da5-4473-be50-df47eef786e2" />
 
-- **Database / File Persistence**: Integrate File I/O or SQLite database to persist employee records across sessions.
-- **Advanced Filtering**: Filter employees by department or designation.
-- **Role-Based Authorization**: Add admin and manager role permissions for editing employee records.
-- **Export Reports**: Export employee data and statistics to CSV or PDF files.
+
+
+
